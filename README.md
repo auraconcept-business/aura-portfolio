@@ -6,10 +6,13 @@ Consultoria, dados/BI e IA aplicada.
 ## Projetos
 
 ### 1. Vamos aprender inglês com o Ghael
-App para crianças de 5 anos.
-Tocar, ouvir em inglês, repetir e ganhar estrelas.
-5 aventuras: Olá!, Cores, Animais, Números e Comida.
-*Projeto AURA. Pronto para testar.*
+O primeiro projeto da AURA Kids.
+App de inglês para crianças dos 3 aos 8 anos.
+6 módulos, com voz infantil.
+Tradução em português europeu e espanhol europeu.
+Jogos: Tetris, torre e memória.
+Autocolantes e música.
+*Projeto AURA Kids.*
 
 ### 2. AURA — Música Inclusiva
 Teoria musical inclusiva.
