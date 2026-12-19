@@ -14,6 +14,7 @@ Jogos: Tetris, torre e jogo da memória.
 Tem adesivos e música.
 Funciona em celular e tablet.
 Os módulos podem ser atualizados com novos aprendizados.
+Novidades: mais vocabulário (11 cores, mais frutas e 10 animais), frases com I like, I love e I want com figuras para escolher e a voz verdadeira do Ghael nas boas-vindas (Hello friends, Olá amiguinhos, Bienvenidos).
 *Projeto da AURA Kids.*
 
 ### 2. AURA — Música Inclusiva
