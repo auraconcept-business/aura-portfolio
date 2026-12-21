@@ -8,9 +8,11 @@ Consultoria em dados, BI e IA aplicada.
 ### 1. Vamos aprender inglês com o Ghael
 O primeiro projeto da AURA Kids.
 Aplicativo de inglês para crianças de 3 a 8 anos.
-São 6 módulos, com voz infantil.
+Agora são 8 módulos, com voz infantil, incluindo os novos módulos Lugares (praia, escola, parque de diversões…) e Países.
+Todas as palavras têm pronúncia em inglês britânico.
+Ícones novos e modernos e um boneco andando pelo parque.
 Tradução para o português europeu e para o espanhol europeu.
-Jogos: Tetris, torre e jogo da memória.
+Jogos: Tetris, Torre e Memória.
 Tem adesivos e música.
 Funciona em celular e tablet.
 Os módulos podem ser atualizados com novos aprendizados.
